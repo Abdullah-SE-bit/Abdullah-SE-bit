@@ -167,8 +167,8 @@ Brings attendance, grades, registration, timetables, and university messaging to
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="profile/activity.svg#still">
-  <img src="profile/activity.svg" alt="GitHub activity showing the last year of contributions, active days, and all-time public commits indexed by GitHub">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/Abdullah-SE-bit/Abdullah-SE-bit/raw/refs/heads/main/profile/activity.svg#still">
+  <img src="https://github.com/Abdullah-SE-bit/Abdullah-SE-bit/raw/refs/heads/main/profile/activity.svg" alt="GitHub activity showing the last year of contributions, active days, and all-time public commits indexed by GitHub">
 </picture>
 
 [![View full contributions on GitHub](profile/buttons/contributions.svg)](https://github.com/Abdullah-SE-bit?tab=overview)
