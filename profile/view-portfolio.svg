@@ -1,6 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 36" role="img" aria-labelledby="title">
-  <title id="title">View portfolio</title>
-  <rect width="148" height="36" rx="7" fill="#FF6B00"/>
-  <text x="14" y="23" fill="#121212" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">View portfolio</text>
-  <path d="M119 23l9-10m-8 0h8v8" fill="none" stroke="#121212" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="144" height="36" viewBox="0 0 144 36" role="img" aria-labelledby="label">
+  <title id="label">View portfolio</title>
+  <style>
+    :root:target * { animation: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .portfolio-arrow { animation: point 1.65s ease-in-out 350ms 2; }
+      @keyframes point { 45% { transform: translate(2.5px, -2.5px); } }
+    }
+  </style>
+  <rect x=".5" y=".5" width="143" height="35" rx="7" fill="#FF6B00"/>
+  <g class="portfolio-arrow"><g transform="translate(10 8.52) scale(0.79)"><path d="M6 18 18 6M9 6h9v9" fill="none" stroke="#121212" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text x="37" y="22.76" fill="#121212" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">View portfolio</text>
 </svg>

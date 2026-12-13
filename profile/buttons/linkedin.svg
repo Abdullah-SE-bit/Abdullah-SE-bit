@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="32" viewBox="0 0 96 32" role="img" aria-labelledby="label">
+  <title id="label">LinkedIn</title>
+  <rect x=".5" y=".5" width="95" height="31" rx="7" fill="#242424" stroke="#545454"/>
+  <g transform="translate(10 7.60) scale(0.7)"><path fill="#FFEBE0" d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM7.5 9a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8ZM6.2 10.5V18h2.6v-7.5Zm4.4 0V18h2.6v-4c0-.9.4-1.5 1.2-1.5s1.1.5 1.1 1.5v4h2.7v-4.8c0-1.9-1-2.9-2.6-2.9-1 0-1.8.5-2.4 1.2v-1Z" fill-rule="evenodd"/></g>
+  <text x="33" y="20.42" fill="#E0E0E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="650">LinkedIn</text>
+</svg>

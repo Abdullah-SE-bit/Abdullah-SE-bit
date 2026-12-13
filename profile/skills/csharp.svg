@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="55" height="28" viewBox="0 0 55 28" role="img" aria-labelledby="label">
+  <title id="label">C#</title>
+  <rect x=".5" y=".5" width="54" height="27" rx="5" fill="#242424" stroke="#545454"/>
+  <g><g transform="translate(8 6.56) scale(0.62)"><path d="M8 4H5v5l-2 3 2 3v5h3m8-16h3v5l2 3-2 3v5h-3m-5-5 3-6" fill="none" stroke="#FFEBE0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text x="29" y="18.08" fill="#E0E0E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="650">C#</text>
+</svg>

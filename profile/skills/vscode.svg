@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="28" viewBox="0 0 87 28" role="img" aria-labelledby="label">
+  <title id="label">VS Code</title>
+  <rect x=".5" y=".5" width="86" height="27" rx="5" fill="#242424" stroke="#545454"/>
+  <g><g transform="translate(8 6.56) scale(0.62)"><path d="M8 6 3 12l5 6m8-12 5 6-5 6m-5 2 2-16" fill="none" stroke="#FFEBE0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text x="29" y="18.08" fill="#E0E0E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="650">VS Code</text>
+</svg>

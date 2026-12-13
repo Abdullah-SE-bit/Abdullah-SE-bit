@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="28" viewBox="0 0 102 28" role="img" aria-labelledby="label">
+  <title id="label">LangGraph</title>
+  <!-- Brand glyph from Simple Icons (CC0 1.0). -->
+  <rect x=".5" y=".5" width="101" height="27" rx="5" fill="#242424" stroke="#545454"/>
+  <g><g transform="translate(8 6.56) scale(0.62)"><path fill="#FFEBE0" d="M5 19H10A5 5 0 115 14ZM19 14A5 5 0 1114 19H19ZM10 5A5 5 0 105 10V5ZM19 5V10A5 5 0 1014 5Z"/></g></g>
+  <text x="29" y="18.08" fill="#E0E0E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="650">LangGraph</text>
+</svg>

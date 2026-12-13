@@ -1,18 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 266" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 840 266" role="img" aria-labelledby="title description">
   <title id="title">Muhammad Abdullah Adnan</title>
   <desc id="description">Full-stack development and applied AI. FAST-NUCES Islamabad.</desc>
+  <style>
+    :root:target * { animation: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .identity { animation: arrive 800ms cubic-bezier(.17,.74,.27,1) both; }
+      .mark { animation: arrive 1s 240ms cubic-bezier(.17,.74,.27,1) both; }
+      .trace { stroke-dasharray: 1; animation: draw 1.65s 150ms cubic-bezier(.2,.7,.25,1) both; }
+      .endpoint { animation: signal 900ms 1.55s ease-out both; }
+      @keyframes arrive { from { opacity: .25; transform: translateY(9px); } }
+      @keyframes draw { from { stroke-dashoffset: 1; } }
+      @keyframes signal { from { opacity: 0; } 35% { opacity: 1; } to { opacity: .64; } }
+    }
+  </style>
   <rect x="0.5" y="0.5" width="839" height="265" rx="18" fill="#121212" stroke="#383838"/>
   <rect x="636" y="22" width="182" height="222" rx="12" fill="#242424"/>
   <path d="M660 204H794M660 62H794M727 45V221" fill="none" stroke="#E0E0E0" stroke-opacity=".12"/>
-  <g transform="translate(659 73) scale(1.75)">
-    <path d="M31.5 7H41L45.8 10.5 69 62.5H57L52.4 58.7 47.3 47H28.4L21.5 62.5H6.5ZM38 22.5 33 37.5H44.6Z" fill="#FFEBE0" fill-rule="evenodd"/>
-    <path d="M31.5 7H41L45.8 10.5H35.8L13.8 59.7 6.5 62.5Z M33 37.5H44.6L46.5 41.8H30.9Z" fill="#E0E0E0" opacity=".68"/>
-    <path d="M45.8 10.5 69 62.5H62.5L42.2 15.6Z M30.1 43.2H45.6L47.3 47H28.4Z" fill="#242424" opacity=".23"/>
+  <path class="trace" d="M656 218h33q6 0 10-4l16-16q4-4 10-4h17q6 0 10-4l14-14q4-4 10-4h24" pathLength="1" fill="none" stroke="#FFEBE0" stroke-width="1.8" stroke-linecap="round" opacity=".64"/>
+  <circle class="endpoint" cx="800" cy="172" r="3" fill="#FFEBE0" opacity=".64"/>
+  <g class="mark">
+    <g transform="translate(659 73) scale(1.75)">
+      <path d="M31.5 7H41L45.8 10.5 69 62.5H57L52.4 58.7 47.3 47H28.4L21.5 62.5H6.5ZM38 22.5 33 37.5H44.6Z" fill="#FFEBE0" fill-rule="evenodd"/>
+      <path d="M31.5 7H41L45.8 10.5H35.8L13.8 59.7 6.5 62.5Z M33 37.5H44.6L46.5 41.8H30.9Z" fill="#E0E0E0" opacity=".68"/>
+      <path d="M45.8 10.5 69 62.5H62.5L42.2 15.6Z M30.1 43.2H45.6L47.3 47H28.4Z" fill="#242424" opacity=".23"/>
+    </g>
   </g>
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#E0E0E0">
     <text x="40" y="56" font-size="19" letter-spacing="1.4">SOFTWARE ENGINEERING · ISLAMABAD</text>
-    <text x="37" y="124" font-size="62" font-weight="650" letter-spacing="-2.8">Muhammad</text>
-    <text x="37" y="188" font-size="62" font-weight="650" letter-spacing="-2.8">Abdullah Adnan</text>
+    <g class="identity">
+      <text x="37" y="124" font-size="62" font-weight="650" letter-spacing="-2.8">Muhammad</text>
+      <text x="37" y="188" font-size="62" font-weight="650" letter-spacing="-2.8">Abdullah Adnan</text>
+    </g>
     <text x="41" y="232" font-size="23">Full-stack development &amp; applied AI</text>
   </g>
 </svg>

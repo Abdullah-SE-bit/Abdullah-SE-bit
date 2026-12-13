@@ -119,9 +119,19 @@ function renderCalendar({ weeks, totalContributions }, publicCommits) {
     `    <rect x="${688 + i * step}" y="267" width="11" height="11" rx="2" fill="${color}"/>`
   );
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="298" viewBox="0 0 840 298" role="img" aria-labelledby="title description">
+  return `<svg xmlns="http://www.w3.org/2000/svg" id="still" width="840" height="298" viewBox="0 0 840 298" role="img" aria-labelledby="title description">
   <title id="title">GitHub activity for ${login}</title>
   <desc id="description">${formatNumber.format(totalContributions)} contributions on ${activeDays} active days from ${dateRange}. ${formatNumber.format(publicCommits)} all-time public commits indexed by GitHub.</desc>
+  <defs>
+    <clipPath id="calendar-window"><rect id="calendar-reveal" width="840" height="298"/></clipPath>
+  </defs>
+  <style>
+    :root:target #calendar-reveal { animation: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      #calendar-reveal { animation: reveal-grid 1.45s cubic-bezier(.21,.67,.28,1) both; }
+      @keyframes reveal-grid { from { transform: scaleX(0); } }
+    }
+  </style>
   <rect x="0.5" y="0.5" width="839" height="297" rx="18" fill="#121212" stroke="#383838"/>
   <g fill="#E0E0E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
 ${metrics.join('\n')}
@@ -129,7 +139,9 @@ ${months.join('\n')}
     <text x="39" y="174" text-anchor="end">M</text>
     <text x="39" y="202" text-anchor="end">W</text>
     <text x="39" y="230" text-anchor="end">F</text>
+    <g clip-path="url(#calendar-window)">
 ${squares.join('\n')}
+    </g>
     <text x="49" y="278">${dateRange}</text>
     <text x="677" y="278" text-anchor="end">Less</text>
 ${legend.join('\n')}
@@ -151,7 +163,9 @@ function commitEntry({ commit, sha }, repo) {
   const subject = Array.from(firstLine);
   const title = subject.length > 100 ? `${subject.slice(0, 99).join('')}…` : firstLine;
   const date = formatCommitDate.format(new Date(commit.committer.date));
-  return `[\`${sha.slice(0, 7)}\`](https://github.com/${repo}/commit/${sha}) ${markdownText(title || 'View commit')} · ${date}`;
+  const shortSha = sha.slice(0, 7);
+  // Keep references in the original subject from autolinking to this README's repository.
+  return `[![View commit ${shortSha}](profile/buttons/commit.svg)](https://github.com/${repo}/commit/${sha}) \`${shortSha}\` <code>${markdownText(title || 'View commit')}</code> · ${date}`;
 }
 
 const recentCommits = commits.items.map(item => {

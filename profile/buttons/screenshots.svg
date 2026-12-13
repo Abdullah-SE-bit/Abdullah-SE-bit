@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="221" height="32" viewBox="0 0 221 32" role="img" aria-labelledby="label">
+  <title id="label">Case study &amp; screenshots</title>
+  <rect x=".5" y=".5" width="220" height="31" rx="7" fill="#242424" stroke="#545454"/>
+  <g transform="translate(10 7.60) scale(0.7)"><path d="M3 5h18v12H3zM12 17v4m-4 0h8" fill="none" stroke="#FFEBE0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="33" y="20.42" fill="#E0E0E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="650">Case study &amp; screenshots</text>
+</svg>

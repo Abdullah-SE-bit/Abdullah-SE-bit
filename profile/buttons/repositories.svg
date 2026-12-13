@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="32" viewBox="0 0 144 32" role="img" aria-labelledby="label">
+  <title id="label">All repositories</title>
+  <rect x=".5" y=".5" width="143" height="31" rx="7" fill="#242424" stroke="#545454"/>
+  <g transform="translate(10 7.60) scale(0.7)"><path d="M5 4h14v16H7a2 2 0 0 1 0-4h12M5 18V4m4 4h6m-6 3h4" fill="none" stroke="#FFEBE0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="33" y="20.42" fill="#E0E0E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="650">All repositories</text>
+</svg>
