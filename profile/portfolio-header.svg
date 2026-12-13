@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 266" role="img" aria-labelledby="title description">
+  <title id="title">Muhammad Abdullah Adnan</title>
+  <desc id="description">Full-stack development and applied AI. FAST-NUCES Islamabad.</desc>
+  <rect x="0.5" y="0.5" width="839" height="265" rx="18" fill="#121212" stroke="#383838"/>
+  <rect x="636" y="22" width="182" height="222" rx="12" fill="#242424"/>
+  <path d="M660 204H794M660 62H794M727 45V221" fill="none" stroke="#E0E0E0" stroke-opacity=".12"/>
+  <g transform="translate(659 73) scale(1.75)">
+    <path d="M31.5 7H41L45.8 10.5 69 62.5H57L52.4 58.7 47.3 47H28.4L21.5 62.5H6.5ZM38 22.5 33 37.5H44.6Z" fill="#FFEBE0" fill-rule="evenodd"/>
+    <path d="M31.5 7H41L45.8 10.5H35.8L13.8 59.7 6.5 62.5Z M33 37.5H44.6L46.5 41.8H30.9Z" fill="#E0E0E0" opacity=".68"/>
+    <path d="M45.8 10.5 69 62.5H62.5L42.2 15.6Z M30.1 43.2H45.6L47.3 47H28.4Z" fill="#242424" opacity=".23"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#E0E0E0">
+    <text x="40" y="56" font-size="19" letter-spacing="1.4">SOFTWARE ENGINEERING · ISLAMABAD</text>
+    <text x="37" y="124" font-size="62" font-weight="650" letter-spacing="-2.8">Muhammad</text>
+    <text x="37" y="188" font-size="62" font-weight="650" letter-spacing="-2.8">Abdullah Adnan</text>
+    <text x="41" y="232" font-size="23">Full-stack development &amp; applied AI</text>
+  </g>
+</svg>

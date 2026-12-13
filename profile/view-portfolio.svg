@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 36" role="img" aria-labelledby="title">
+  <title id="title">View portfolio</title>
+  <rect width="148" height="36" rx="7" fill="#FF6B00"/>
+  <text x="14" y="23" fill="#121212" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">View portfolio</text>
+  <path d="M119 23l9-10m-8 0h8v8" fill="none" stroke="#121212" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+</svg>
