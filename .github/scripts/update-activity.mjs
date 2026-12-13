@@ -111,7 +111,7 @@ function renderCalendar({ weeks, totalContributions }, publicCommits) {
       }
       const y = top + weekday * step;
       const countLabel = contributionCount === 1 ? 'contribution' : 'contributions';
-      return `    <rect x="${x}" y="${y}" width="11" height="11" rx="2" fill="${colors[contributionLevel]}"><title>${date} · ${contributionCount} ${countLabel}</title></rect>`;
+      return `      <rect x="${x}" y="${y}" width="11" height="11" rx="2" fill="${colors[contributionLevel]}"><title>${date} · ${contributionCount} ${countLabel}</title></rect>`;
     });
   });
 
@@ -124,12 +124,18 @@ function renderCalendar({ weeks, totalContributions }, publicCommits) {
   <desc id="description">${formatNumber.format(totalContributions)} contributions on ${activeDays} active days from ${dateRange}. ${formatNumber.format(publicCommits)} all-time public commits indexed by GitHub.</desc>
   <defs>
     <clipPath id="calendar-window"><rect id="calendar-reveal" width="840" height="298"/></clipPath>
+    <g id="calendar-cells">
+${squares.join('\n')}
+    </g>
   </defs>
   <style>
     :root:target #calendar-reveal { animation: none; }
     @media (prefers-reduced-motion: no-preference) {
-      #calendar-reveal { animation: reveal-grid 1.45s cubic-bezier(.21,.67,.28,1) both; }
-      @keyframes reveal-grid { from { transform: scaleX(0); } }
+      #calendar-reveal { animation: reveal-grid 4.8s cubic-bezier(.21,.67,.28,1) infinite; }
+      @keyframes reveal-grid {
+        0%, 100% { transform: scaleX(0); }
+        30%, 90% { transform: scaleX(1); }
+      }
     }
   </style>
   <rect x="0.5" y="0.5" width="839" height="297" rx="18" fill="#121212" stroke="#383838"/>
@@ -139,9 +145,8 @@ ${months.join('\n')}
     <text x="39" y="174" text-anchor="end">M</text>
     <text x="39" y="202" text-anchor="end">W</text>
     <text x="39" y="230" text-anchor="end">F</text>
-    <g clip-path="url(#calendar-window)">
-${squares.join('\n')}
-    </g>
+    <use href="#calendar-cells" opacity=".55" aria-hidden="true"/>
+    <use href="#calendar-cells" clip-path="url(#calendar-window)"/>
     <text x="49" y="278">${dateRange}</text>
     <text x="677" y="278" text-anchor="end">Less</text>
 ${legend.join('\n')}
