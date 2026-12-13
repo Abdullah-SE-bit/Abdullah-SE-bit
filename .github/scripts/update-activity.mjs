@@ -3,7 +3,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 const login = process.env.GITHUB_REPOSITORY_OWNER ?? 'Abdullah-SE-bit';
 const portfolioRepo = 'Abdullah-SE-bit/Abdullah-SE-bit.github.io';
 const token = process.env.GITHUB_TOKEN;
-if (!token) throw new Error('GITHUB_TOKEN is required to read the contribution calendar.');
+if (!token) throw new Error('GITHUB_TOKEN is required to refresh GitHub activity.');
 
 const query = `
   query ProfileActivity($login: String!) {
@@ -30,20 +30,28 @@ const search = new URLSearchParams({
 async function github(path, options = {}) {
   const response = await fetch(`https://api.github.com${path}`, {
     ...options,
-    headers: { Accept: 'application/vnd.github+json', ...options.headers },
+    headers: {
+      Accept: 'application/vnd.github+json',
+      Authorization: `Bearer ${token}`,
+      ...options.headers,
+    },
     signal: AbortSignal.timeout(30_000),
   });
-  if (!response.ok) throw new Error(`GitHub ${path} returned HTTP ${response.status}.`);
+  if (!response.ok) {
+    const error = await response.json().catch(() => ({}));
+    const detail = error.message ?? response.statusText;
+    throw new Error(`GitHub ${path} returned HTTP ${response.status}: ${detail}`);
+  }
   return response.json();
 }
 
 const [graph, commits, portfolioCommits] = await Promise.all([
   github('/graphql', {
     method: 'POST',
-    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ query, variables: { login } }),
   }),
-  // The commit search runs as a signed-out visitor and only searches public repositories.
+  // The search qualifier and the visibility check below keep the commit list public.
   github(`/search/commits?${search}`),
   github(`/repos/${portfolioRepo}/commits?per_page=1`),
 ]);
