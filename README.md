@@ -176,7 +176,7 @@ Brings attendance, grades, registration, timetables, and university messaging to
 ### Recent public commits
 
 <!-- recent-commits:start -->
-**Latest portfolio update** · [![View commit 3ed9e23](profile/buttons/commit.svg)](https://github.com/Abdullah-SE-bit/Abdullah-SE-bit.github.io/commit/3ed9e23b402044cd088c1c62bbfd286b5031edc2) `3ed9e23` <code>Update services for full-stack, applied AI, commerce, and automation</code> · Dec 14, 2026
+**Latest portfolio update** · [![View commit d4a0c41](profile/buttons/commit.svg)](https://github.com/Abdullah-SE-bit/Abdullah-SE-bit.github.io/commit/d4a0c41a4dada7908a2052138ccc05f26f868eda) `d4a0c41` <code>Close mobile project previews on touch release</code> · Dec 14, 2026
 
 - [![View commit f78ed8f](profile/buttons/commit.svg)](https://github.com/Abdullah-SE-bit/Gloron/commit/f78ed8f705583ed35fd7968a69c5959d3423bdc5) `f78ed8f` <code>Merge pull request #3 from Abdullah-SE-bit/home-art-options</code> · Dec 5, 2026 · Abdullah-SE-bit/Gloron
 - [![View commit 2ed25a3](profile/buttons/commit.svg)](https://github.com/Abdullah-SE-bit/Gloron/commit/2ed25a3cf14fe6b5fd5d16b3777441a01b61f48e) `2ed25a3` <code>Merge pull request #2 from Abdullah-SE-bit/header-dark-mode</code> · Dec 5, 2026 · Abdullah-SE-bit/Gloron
